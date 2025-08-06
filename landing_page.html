@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+        theme: {
+            extend: {
+            fontFamily: {
+            script: ['"Dancing Script"', 'cursive'],
+            sans: ['"Poppins"', 'sans-serif']
+            }
+        }
+        }
+    }
+
+    
+    </script>
+
+    
+    
+</head>
+<body>
+<header class="flex flex-wrap lg:justify-start lg:flex-nowrap z-50 w-full py-7 bg-stone-800">
+  <nav class="relative max-w-7xl w-full flex flex-wrap lg:grid lg:grid-cols-12 basis-full items-center px-4 md:px-6 lg:px-8 mx-auto">
+
+    <!-- Logo Section - Updated -->
+    <div class="lg:col-span-3 flex items-center gap-3">
+      <a href="#" class="flex items-center space-x-3 group">
+        <img 
+          src="https://img.freepik.com/free-vector/bakery-fresh-delicious-text-banner-poster-design_1308-123028.jpg?semt=ais_hybrid&w=740" 
+          alt="Cakely Logo"
+          class="h-12 w-12 object-cover rounded-full border-2 border-yellow-400 group-hover:scale-105 transition-transform duration-300"
+        />
+        <span class="text-2xl font-script text-white font-bold group-hover:text-yellow-400 transition-colors duration-300">
+          Cakely
+        </span>
+      </a>
+    </div>
+
+    <!-- Search Bar Section -->
+    <div id="hs-pro-hcail" class="hs-collapse hidden overflow-hidden transition-all duration-300 basis-full grow lg:block lg:w-auto lg:basis-auto lg:order-2 lg:col-span-6" aria-labelledby="hs-pro-hcail-collapse">
+      <form class="w-full max-w-xl mx-auto flex justify-center items-center py-4 lg:py-0">
+        <input type="text" placeholder="Search for cakes, desserts, etc..." class="w-full px-4 py-2 rounded-l-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-yellow-400" />
+        <button type="submit" class="bg-yellow-400 hover:bg-yellow-500 text-black font-semibold px-4 py-2 rounded-r-xl border border-red-400">Search</button>
+      </form>
+    </div>
+
+    <!-- Button Group -->
+    <div class="flex items-center gap-x-1 lg:gap-x-2 ms-auto py-1 lg:ps-6 lg:order-3 lg:col-span-3">
+      <button type="button" class="size-9.5 relative flex justify-center items-center rounded-xl bg-white border border-gray-200 text-black hover:bg-gray-100 focus:outline-hidden focus:bg-gray-100 disabled:opacity-50 disabled:pointer-events-none">
+        <span class="sr-only">Search</span>
+        <svg class="shrink-0 size-4" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+      </button>
+      <button type="button" class="size-9.5 relative flex justify-center items-center rounded-xl bg-white border border-gray-200 text-black hover:bg-gray-100 focus:outline-hidden focus:bg-gray-100 disabled:opacity-50 disabled:pointer-events-none">
+        <span class="sr-only">Cart</span>
+        <svg class="shrink-0 size-4" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+      </button>
+      <button type="button" class="py-2 px-3 inline-flex items-center gap-x-2 text-sm font-medium rounded-xl border border-transparent bg-yellow-400 text-black hover:bg-yellow-500 focus:outline-hidden focus:bg-yellow-500 transition">
+        Sign in
+      </button>
+
+      <!-- Mobile Toggle Button -->
+      <div class="lg:hidden">
+        <button type="button" class="hs-collapse-toggle size-9.5 flex justify-center items-center text-sm font-semibold rounded-xl border border-gray-200 text-black hover:bg-gray-100 focus:outline-hidden focus:bg-gray-100 disabled:opacity-50 disabled:pointer-events-none" id="hs-pro-hcail-collapse" aria-expanded="false" aria-controls="hs-pro-hcail" aria-label="Toggle navigation" data-hs-collapse="#hs-pro-hcail">
+          <svg class="hs-collapse-open:hidden shrink-0 size-4" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="3" x2="21" y1="6" y2="6"/><line x1="3" x2="21" y1="12" y2="12"/><line x1="3" x2="21" y1="18" y2="18"/></svg>
+          <svg class="hs-collapse-open:block hidden shrink-0 size-4" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+    </div>
+    <!-- End Button Group -->
+
+  </nav>
+</header>
+
+
+
+
+
+
+
+
+
+    
+    <main>
+
+        <section class="bg-white text-black p-4 font-sans">
+            <ul class="flex justify-center space-x-10 font-bold ">
+                <li><a href="#home" class="hover:text-stone-400 px-2">Cake</a></li>
+                <li><a href="#menu" class="hover:text-stone-400 px-2">Theme Cakes</a></li>
+                <li><a href="#cakes" class="hover:text-stone-400 px-2">By Relationship</a></li>
+                <li><a href="#contactUs" class="hover:text-stone-400 px-2">Desserts</a></li>
+                <li><a href="#home" class="hover:text-stone-400 px-2">Birthday</a></li>
+                <li><a href="#menu" class="hover:text-stone-400 px-2">Hampers</a></li>
+                <li><a href="#cakes" class="hover:text-stone-400 px-2">Aanniversary</a></li>
+                <li><a href="#contactUs" class="hover:text-stone-400 px-2">Occasion</a></li>
+                <li><a href="#contactUs" class="hover:text-stone-400 px-2">Customized Cakes</a></li>
+
+            </ul>
+        </section>
+
+
+        <article>
+            <section class=" h-96 text-center flex-justify-center flex-col items-center pt-20 bg-[url('https://platestory.in/cdn/shop/files/Leonardo_Vision_XL_Design_a_soft_and_elegant_hero_section_back_7.jpg?v=1744206871&width=1500')]  bg-cover bg-bottom text-white-500">
+                <h1 class="text-6xl text-black text-bolder font-script font-bold m-0">Delight in every bite!</h1>
+                <p class="text-3xl text-bolder pt-5 pb-7 font-script">Every bite tells a story, baked with love to warm your heart and soul.</p>
+                <button class="bg-neutral-800 hover:bg-neutral-950 border-2 border-black-500 text-bolder text-lg rounded text-white py-2.5 px-3 ">Order now</button>
+            </section>
+        </article>
+
+        <h1 class="text-4xl text-center font-bold pt-20 mb-6 font-script">Signature</h1>
+
+        <article>
+
+            <section class="m-20 max-w-[98%] md:max-w-[90%] lg:max-w-[80%] mx-auto">
+
+                <div class="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3 gap-4">
+                    
+                    <div class="border-2 shadow-md rounded-md transform transition-transform duration-300 hover:scale-105 hover:shadow-xl ">
+                        
+                        <img class="h-80 object-contain w-full rounded-t-md" src="https://liliyum.com/cdn/shop/products/floralmacaroncake_1024x.jpg?v=1652425741" alt="">
+                        <div class="text-center p-4">
+                            <h2 class="text-2xl font-bold font-script">Floral Cakes</h2>
+                            <p class="font-sans">Elegant, blooming, sweet celebration cakes.</p>
+                        </div>
+                    </div>  
+
+                    <div class="border-2 shadow-md rounded-md transform transition-transform duration-300 hover:scale-105 hover:shadow-xl">
+                        
+                        <img class="h-80 object-contain w-full rounded-t-md" src="https://liliyum.com/cdn/shop/products/Chocolate-Decadence-1_720x.jpg?v=1631792545" alt="">
+                        <div class="text-center p-4">
+                            <h2 class="text-2xl font-bold font-script">Chocolate Jar Cake</h2>
+                            <p class="font-sans">Rich, moist, layered chocolate delight.</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="border-2 shadow-md rounded-md transform transition-transform duration-300 hover:scale-105 hover:shadow-xl">
+                        
+                        <img class="h-80 object-contain w-full rounded-t-md" src="https://liliyum.com/cdn/shop/products/Dark-Chocolate-Brownie-2_540x.jpg?v=1630923932" alt="">
+                        <div class="text-center p-4">
+                            <h2 class="text-2xl font-script font-bold">Dark Chocolate Brownie</h2>
+                            <p class="font-sans">Rich, fudgy, decadent chocolate delight.</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+        </article>
+
+
+    <article>
+        <section class=" h-96 flex flex-col justify-center items-center text-center pt-20 bg-[url('https://img.freepik.com/free-photo/cute-cake-with-marshmallow-roses_23-2147699334.jpg')] bg-no-repeat bg-cover text-white-500 m-20  " >
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 lg:grid-cols-2 gap-10">    
+
+        <div class="flex flex-col items-center justify-center">
+            <h2 class=" text-4xl font-semibold mb-10 font-script">Special Offer</h2>
+            <div class="bg-white w-48 h-14 flex justify-center items-center text-black text-lg font-bold rounded-lg mb-2">20% OFF</div>
+            <button class="bg-yellow-600 text-white mt-3 rounded-xl items-center py-2 px-4 hover:bg-yellow-700">ORDER TODAY</button>
+        </div>
+
+        <div class="mb-16">
+            <img src=" https://png.pngtree.com/recommend-works/png-clipart/20250308/ourmid/pngtree-birthday-cake-gift-balloon-candy-png-image_15746971.png"  alt="">
+        </div>
+
+    </div>  
+
+        </section>
+    </article>  
+
+
+<article>
+  <section class="h-auto bg-rose-200 p-10 max-w-[98%] md:max-w-[90%] lg:max-w-[90%] mx-auto ">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+      
+      
+      <div class="flex flex-col items-center gap-4 px-4 text-center">
+        <img class="h-20" src="https://cdn-icons-png.freepik.com/512/7610/7610553.png" alt="">
+        <h1 class="text-lg font-semibold">FIND NEAREST SHOP</h1>
+        <p>Use our branch locator to find the nearest branch in your city.</p>
+      </div>
+      
+      
+      <div class="flex flex-col items-center gap-4 px-4 text-center">
+        <img class="h-20" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-4vGx6TIk1o0AyytR_9gXKx4OSTcTC444Fw&s" alt="">
+        <h1 class="text-lg font-semibold">RECOMMENDATIONS</h1>
+        <p>Check out reviews and recommendations from our customers.</p>
+      </div>
+      
+      
+      <div class="flex flex-col items-center gap-4 px-4 text-center">
+        <img class="h-20" src="https://uxwing.com/wp-content/themes/uxwing/download/e-commerce-currency-shopping/order-placed-purchased-icon.svg" alt="">
+        <h1 class="text-lg font-semibold">PLACE AN ORDER</h1>
+        <p>Ready to order? Browse our products and checkout securely.</p>
+      </div>
+      
+    </div>
+  </section>
+</article>
+
+<article>
+  <section class="max-w-[98%] md:max-w-[90%] lg:max-w-[90%] mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 mt-20">
+
+
+    <div class="bg-rose-200 flex flex-col md:flex-row items-center p-6 rounded-lg shadow-md">
+      <div class="w-full md:w-1/2 flex justify-center">
+        <img class="hover:scale-105 transition-transform duration-300 w-48 md:w-60" src="/donut.png" alt="Donut">
+      </div>
+      <div class="w-full md:w-1/2 flex flex-col items-center text-center px-4 mt-6 md:mt-0">
+        <h1 class="text-2xl font-semibold font-sans">DIPPIN' DONUTS</h1>
+        <p class="font-script mt-2">Dive into our world of deliciously dipped creations.</p>
+        <button class="bg-yellow-600 text-white mt-4 rounded-xl py-2 px-4 hover:bg-yellow-700 font-sans">Start Dippin</button>
+      </div>
+    </div>
+
+
+    <div class="bg-blue-200 flex flex-col md:flex-row items-center p-6 rounded-lg shadow-md">
+      <div class="w-full md:w-1/2 flex justify-center">
+        <img class="hover:scale-105 transition-transform duration-300 w-48 md:w-60" src="/cupcake-removebg-preview.png" alt="Cupcake">
+      </div>
+      <div class="w-full md:w-1/2 flex flex-col items-center text-center px-4 mt-6 md:mt-0">
+        <h1 class="text-2xl font-semibold font-sans">Cupcake Carousel</h1>
+        <p class="font-script mt-2">Indulge in soft, frosted bites of cupcake perfection.</p>
+        <button class="bg-yellow-600 text-white mt-4 rounded-xl py-2 px-4 hover:bg-yellow-700 font-sans">Start Dippin</button>
+      </div>
+    </div>
+
+  </section>
+</article>
+
+
+  
+
+
+    
+    
+
+    </main>
+
+    <footer class="px-16 py-16 bg-stone-800 mt-8 text-gray-100">
+
+      <div class="grid grid-cols-12 mx-w-[90%] lg-max-w-[80%] gap-5 mx-auto">
+
+          <div class="col-span-12 md:col-span-6 ">
+            <h1 class="text-3xl font-bold my-3 mb-5">Cakely</h1>
+            <p class="text-lg font-bold">&copy;2025,All Rights Reserved</p>
+            <p> At Sweet Bloom Bakery, we blend tradition with creativity to craft delightful treats made with love. Every bite tells a story of freshness, flavor, and passion.</p>
+
+
+          </div>
+
+          <div class="col-span-4 md:col-span-2">
+            <div class="color-white-500 block mb-10 ">
+              <h1 class="text-xl font-bold my-3">Navigation</h1>
+              <a class="block text-gray-100 hover:text-gray-500" href="">About Us</a>
+              <a class="block text-gray-100 hover:text-gray-500" href="">Contact Us</a>
+              <a class="block text-gray-100 hover:text-gray-500" href="">My Orders</a>
+              <a class="block text-gray-100 hover:text-gray-500" href="">Terms & Conditions</a>
+              <a class="block text-gray-100 hover:text-gray-500" href="" href="">Returns & Exchanges</a>
+            </div>
+          </div>
+
+                  <div class="col-span-4 md:col-span-2">
+            <h1 class="text-xl font-bold my-3 ">Quick Links</h1>
+            <a class="block text-gray-100 hover:text-gray-500 text-lg" href="#">Home</a>
+            <a class="block text-gray-100 hover:text-gray-500 text-lg" href="#">Sales</a>
+            <a class="block text-gray-100 hover:text-gray-500  text-lg" href="#">Services</a>
+            <a class="block text-gray-100 hover:text-gray-500  text-lg" href="#">Feedbacks</a>
+
+
+        </div>
+        <div class="col-span-4 md:col-span-2">
+            <h1 class="text-xl font-bold my-3 ">Categories</h1>
+            <a class="block text-gray-100 hover:text-gray-500  text-lg" href="#">Birthday Cakes</a>
+            <a class="block text-gray-100 hover:text-gray-500  text-lg" href="#">Floral Cakes</a>
+            <a class="block text-gray-100 hover:text-gray-500  text-lg" href="#">Brownies</a>
+            <a class="block text-gray-100 hover:text-gray-500  text-lg" href="#">Jar</a>
+        </div>
+
+
+
+
+      </div>
+
+    </footer>
+    
+</body>
+</html>
